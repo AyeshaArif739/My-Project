@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Discover FreshSqueeze's story, crafting cold-pressed juices with passion, sustainability, and community focus since 2015.">
+  <meta name="keywords" content="FreshSqueeze, cold-pressed juice, about us, healthy drinks, sustainability, organic">
+  <meta name="author" content="FreshSqueeze Team">
+  <title>About Us - FreshSqueeze</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+  <!-- AOS for scroll animations -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./Style/About.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-light shadow-sm py-3 sticky-top">
+    <div class="container">
+      <h1 class="navbar-brand name mb-0">Fresh<span style="opacity:.9">Squeeze</span></h1>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto me-3">
+          <li class="nav-item"><a class="nav-link" href="HomePage.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../Product/Product.html">Products and Menu</a></li>
+          <li class="nav-item"><a class="nav-link active" href="About.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="Store Location.html">Store Location</a></li>
+          <li class="nav-item"><a class="nav-link" href="Franchise.html">Franchising</a></li>
+          <li class="nav-item"><a class="nav-link" href="../project/catering/catering.html">Catering</a></li>
+          <li class="nav-item"><a class="nav-link" href="Feedback.html">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- DARK LIGHT TOGGLE -->
+        <div class="d-flex align-items-center gap-2">
+          <button id="themeToggle" class="btn btn-sm btn-outline-secondary" title="Toggle dark / light">
+            <i id="themeIcon" class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="about" class="hero" aria-labelledby="aboutHeading">
+    <img class="hero-image" src="./Assests/Juice for the Creative Spark.jpg" alt="Fresh juice hero image"/>
+    <video autoplay muted loop playsinline>
+      <source src="https://cdn.coverr.co/videos/coverr-pouring-fresh-juice-7534/1080p.mp4" type="video/mp4">
+    </video>
+    <div class="overlay" data-aos="zoom-in-up" data-aos-duration="1200">
+      <h1 id="aboutHeading" class="mb-2">About FreshSqueeze</h1>
+      <p class="lead">Crafting natural, cold-pressed juices with passion and purpose since 2015.</p>
+      <div class="d-flex justify-content-center gap-3 mt-3">
+        <a class="btn btn-primary-custom" href="#story" aria-label="Our journey">Our Journey</a>
+        <a class="btn btn-outline-light pt-2" href="#team" aria-label="Meet the team">Meet the Team</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- OUR STORY -->
+  <section id="story" class="py-6 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center" data-aos="zoom-in" data-aos-duration="1200">Our Journey</h2>
+      <p class="muted text-center mb-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1200">
+        From a humble farmer's market stand to a beloved brand, FreshSqueeze is driven by a passion for health and sustainability.
+      </p>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6 order-lg-2" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="1200">
+          <img src="Assests/about img.webp" alt="From farm to bottle" class="img-fluid rounded" style="max-height: 400px; width: 100%; object-fit: cover; box-shadow: 0 5px 20px var(--card-shadow);" loading="lazy"/>
+        </div>
+        <div class="col-lg-6 order-lg-1" data-aos="fade-right" data-aos-delay="300" data-aos-duration="1200">
+          <h3 class="fw-bold mb-3 text-pink">From Farm to Bottle</h3>
+          <p class="muted">
+            Founded in 2015 by Sarah Thompson, FreshSqueeze began as a small stand at a local farmer's market. Our mission was to deliver pure, cold-pressed juices without preservatives. By partnering with over 50 local farms, we ensure every bottle bursts with fresh, organic flavor.
+          </p>
+          <p class="muted">
+            Sustainability is our heartbeat. In 2018, we introduced eco-friendly packaging, and by 2024, our "Recycle & Refresh" program reduced waste by 30%. Today, we serve 35+ cities, staying true to our roots while innovating for a healthier planet.
+          </p>
+          <a class="btn btn-outline-dark mt-3" href="#contact" aria-label="Get in touch">Get in Touch</a>
+        </div>
+      </div>
+      <!-- Timeline -->
+      <div class="timeline mt-5">
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1200">
+          <div class="timeline-content">
+            <h5 class="fw-bold text-pink">2015: Founded</h5>
+            <p class="muted mb-0">Sarah Thompson launched FreshSqueeze at a local farmer's market.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1200">
+          <div class="timeline-content">
+            <h5 class="fw-bold text-pink">2018: Eco-Friendly Packaging</h5>
+            <p class="muted mb-0">Introduced sustainable, recyclable bottles.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="600" data-aos-duration="1200">
+          <div class="timeline-content">
+            <h5 class="fw-bold text-pink">2020: First Store</h5>
+            <p class="muted mb-0">Opened our flagship store, expanding our reach.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="700" data-aos-duration="1200">
+          <div class="timeline-content">
+            <h5 class="fw-bold text-pink">2023: 50+ Farms</h5>
+            <p class="muted mb-0">Partnered with 50+ local farms for organic produce.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="800" data-aos-duration="1200">
+          <div class="timeline-content">
+            <h5 class="fw-bold text-pink">2024: Green Award</h5>
+            <p class="muted mb-0">Received the Green Business Award for sustainability.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE MAKE YOUR JUICE -->
+  <section id="process" class="py-6 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center" data-aos="zoom-in" data-aos-duration="1200">How We Make Your Juice</h2>
+      <p class="muted text-center mb-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1200">
+        From farm to bottle - our commitment to quality at every step
+      </p>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="200" data-aos-duration="1200">
+          <div class="process-card">
+            <div class="process-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h5>1. Fresh Selection</h5>
+            <p class="muted">We handpick organic fruits and vegetables from our trusted local farms every morning, ensuring peak freshness and flavor in every bottle.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="300" data-aos-duration="1200">
+          <div class="process-card">
+            <div class="process-icon">
+              <i class="fas fa-blender"></i>
+            </div>
+            <h5>2. Cold-Pressing</h5>
+            <p class="muted">Our advanced cold-press technology extracts maximum nutrients and flavor without heat, preserving natural enzymes and vitamins for optimal health benefits.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="400" data-aos-duration="1200">
+          <div class="process-card">
+            <div class="process-icon">
+              <i class="fas fa-bottle-water"></i>
+            </div>
+            <h5>3. Eco-Bottling</h5>
+            <p class="muted">Bottled in sustainable, recyclable containers within hours of pressing. No preservatives, no additives - just pure, delicious juice delivered fresh.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="py-6 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center" data-aos="zoom-in" data-aos-duration="1200">Meet Our Team</h2>
+      <p class="muted text-center mb-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1200">
+        The passionate people behind every bottle of FreshSqueeze.
+      </p>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4 col-sm-6" data-aos="flip-left" data-aos-delay="200" data-aos-duration="1200">
+          <div class="card team-card shadow-sm text-center p-0">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Thompson, Founder & CEO" class="rounded-circle mx-auto mt-3" loading="lazy"/>
+            <div class="card-body">
+              <h5 class="fw-bold text-pink mb-1">Sarah Thompson</h5>
+              <p class="text-pink mb-2 small">Founder & CEO</p>
+              <p class="muted small">Sarah's vision for natural juices sparked FreshSqueeze's journey.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" data-aos="flip-left" data-aos-delay="300" data-aos-duration="1200">
+          <div class="card team-card shadow-sm text-center p-0">
+            <img src="https://randomuser.me/api/portraits/men/36.jpg" alt="Michael Chen, Head of Operations" class="rounded-circle mx-auto mt-3" loading="lazy"/>
+            <div class="card-body">
+              <h5 class="fw-bold text-pink mb-1">Michael Chen</h5>
+              <p class="text-pink mb-2 small">Head of Operations</p>
+              <p class="muted small">Michael ensures every bottle is crafted and delivered fresh.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" data-aos="flip-left" data-aos-delay="400" data-aos-duration="1200">
+          <div class="card team-card shadow-sm text-center p-0">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Emily Rivera, Lead Juicer" class="rounded-circle mx-auto mt-3" loading="lazy"/>
+            <div class="card-body">
+              <h5 class="fw-bold text-pink mb-1">Emily Rivera</h5>
+              <p class="text-pink mb-2 small">Lead Juicer</p>
+              <p class="muted small">Emily crafts our signature blends with flavor and nutrition.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" data-aos="flip-left" data-aos-delay="500" data-aos-duration="1200">
+          <div class="card team-card shadow-sm text-center p-0">
+            <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="James Patel, Marketing Director" class="rounded-circle mx-auto mt-3" loading="lazy"/>
+            <div class="card-body">
+              <h5 class="fw-bold text-pink mb-1">James Patel</h5>
+              <p class="text-pink mb-2 small">Marketing Director</p>
+              <p class="muted small">James spreads the word about FreshSqueeze's mission and flavors.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" data-aos="flip-left" data-aos-delay="600" data-aos-duration="1200">
+          <div class="card team-card shadow-sm text-center p-0">
+            <img src="https://randomuser.me/api/portraits/women/88.jpg" alt="Laura Kim, Sustainability Lead" class="rounded-circle mx-auto mt-3" loading="lazy"/>
+            <div class="card-body">
+              <h5 class="fw-bold text-pink mb-1">Laura Kim</h5>
+              <p class="text-pink mb-2 small">Sustainability Lead</p>
+              <p class="muted small">Laura drives our eco-friendly initiatives and partnerships.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" data-aos="flip-left" data-aos-delay="700" data-aos-duration="1200">
+          <div class="card team-card shadow-sm text-center p-0">
+            <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="David Lee, Supply Chain Manager" class="rounded-circle mx-auto mt-3" loading="lazy"/>
+            <div class="card-body">
+              <h5 class="fw-bold text-pink mb-1">David Lee</h5>
+              <p class="text-pink mb-2 small">Supply Chain Manager</p>
+              <p class="muted small">David ensures our organic produce reaches us fresh daily.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5>About</h5>
+          <p>Fresh Squeeze offers delicious, fresh-pressed juices made from the finest fruits and vegetables.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="HomePage.html"><i class="bi bi-house-door-fill me-2"></i>Home</a></li>
+            <li><a href="Feedback.html"><i class="bi bi-collection-fill me-2"></i>Feedback</a></li>
+            <li><a href="FAQ.html"><i class="bi bi-question-circle-fill me-2"></i>FAQ</a></li>
+            <li><a href="#contact"><i class="bi bi-envelope-fill me-2"></i>Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Contact</h5>
+          <address class="add">
+            <i class="bi bi-envelope me-2"></i>
+            <a href="mailto:info@freshsqueeze.com">info@freshsqueeze.com</a><br>
+            <i class="bi bi-telephone me-2"></i>
+            <a href="tel:+92457362937">+92 457362937</a>
+          </address>
+          <div class="social-icons mt-3">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+  
+      <hr>
+  
+      <p class="text-center mb-0">&copy; 2025 Fresh Squeeze. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    // Initialize AOS
+    AOS.init({ 
+      duration: 900, 
+      once: true, 
+      easing: 'ease-out-quart',
+      offset: 100
+    });
+
+    // Theme toggle with localStorage persistence
+    const body = document.body;
+    const toggleBtn = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    
+    function applyTheme(theme) {
+      body.setAttribute('data-theme', theme);
+      if (theme === 'dark') {
+        themeIcon.className = 'fas fa-sun';
+      } else {
+        themeIcon.className = 'fas fa-moon';
+      }
+    }
+    
+    // Load saved theme or detect system preference
+    const savedTheme = (() => {
+      try {
+        return localStorage.getItem('fs_theme');
+      } catch (e) {
+        return null;
+      }
+    })();
+    
+    const initialTheme = savedTheme || 
+      (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    
+    applyTheme(initialTheme);
+    
+    toggleBtn.addEventListener('click', () => {
+      const currentTheme = body.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      applyTheme(newTheme);
+      
+      // Save to localStorage
+      try {
+        localStorage.setItem('fs_theme', newTheme);
+      } catch (e) {
+        console.log('Unable to save theme preference');
+      }
+    });
+
+    // Image error handler with fallback
+    document.querySelectorAll('img').forEach(img => {
+      img.addEventListener('error', function() {
+        this.src = 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=1600&q=80';
+      });
+    });
+
+    // Mobile navbar auto-close
+    document.querySelectorAll('#navMenu .nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        const navbarCollapse = document.getElementById('navMenu');
+        if (navbarCollapse.classList.contains('show')) {
+          const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+          if (bsCollapse) bsCollapse.hide();
+        }
+      });
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+        if (href !== '#' && document.querySelector(href)) {
+          e.preventDefault();
+          document.querySelector(href).scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Navbar background on scroll
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('mainNav');
+      if (window.scrollY > 50) {
+        navbar.style.boxShadow = '0 4px 12px var(--card-shadow)';
+      } else {
+        navbar.style.boxShadow = '0 2px 10px var(--card-shadow)';
+      }
+    });
+  </script>
+</body>
+</html>
