@@ -1,0 +1,146 @@
+  :root {
+      --bg: #f9fafc;
+      --text: #222;
+      --accent: chocolate;
+      --card: #fff;
+      --nav-bg: linear-gradient(180deg, whitesmoke, white);
+      --nav-text: #222;
+      --footer-bg: chocolate;
+      --footer-text: #bbb;
+    }
+
+    [data-theme="dark"] {
+      --bg: #121212;
+      --text: #eee;
+      --accent: #f1c40f;
+      --card: #1e1e1e;
+      --nav-bg: linear-gradient(180deg, #1a1a1a, #000);
+      --nav-text: #eee;
+      --footer-bg: #000;
+      --footer-text: #888;
+    }
+
+    body {
+      font-family: "";
+      background: var(--bg);
+      color: var(--text);
+      transition: all 0.4s ease;
+    }
+
+    
+
+    /* Theme toggle button (keep square style) */
+    #themeToggle {
+      background: none;
+      border: 1px solid #aaa;
+      border-radius: 6px;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+
+    #themeToggle:hover {
+      background: rgba(0,0,0,0.05);
+    }
+
+    [data-theme="dark"] #themeToggle:hover {
+      background: rgba(255,255,255,0.1);
+    }
+
+ body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f5ef;
+  color: #1e1e1e;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #2b2b2b;
+}
+
+.location-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.photo {
+  width: 220px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.details {
+  text-align: left;
+}
+
+.details p {
+  margin: 5px 0;
+  line-height: 1.5;
+}
+
+.map iframe {
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .info {
+    flex-direction: column;
+  }
+
+  .photo {
+    margin: 0 0 15px 0;
+  }
+
+  .details {
+    text-align: center;
+  }
+}
+
+ /* Footer */
+    footer {
+      background: var(--footer-bg);
+      color: var(--footer-text);
+      padding: 60px 0 30px;
+      transition: all 0.4s ease;
+    }
+
+    footer h5 {
+      color: #fff;
+    }
+
+    footer a {
+      color: #f1c40f;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .social-icons a {
+      margin-right: 10px;
+      font-size: 20px;
+      color: #f1c40f;
+    }
